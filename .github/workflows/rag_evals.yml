@@ -1,0 +1,52 @@
+name: RAG Eval & Permission Safety CI
+
+on:
+  pull_request:
+    branches: [main, master]
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  rag-evals:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Cache HuggingFace sentence-transformers model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: ${{ runner.os }}-hf-minilm-l6-v2
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Verify company dataset exists
+        run: python generate_company_docs.py
+
+      - name: Run unit and integration tests
+        run: pytest -v
+
+      - name: Run RAG ingestion pipeline
+        run: python rag_pipeline.py --docs-dir company_docs --persist-dir chroma_db
+
+      - name: Run RAG eval suite (fail on threshold drop or any permission leak)
+        run: python evals/run_evals.py --no-llm --fail-on-threshold
+
+      - name: Upload eval artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rag-eval-report
+          path: evals/results/

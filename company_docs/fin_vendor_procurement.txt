@@ -1,0 +1,7 @@
+Vendor Procurement Policy
+
+# Purchase Order Requirements
+A formal Purchase Order (PO) is mandatory before signing any vendor contract exceeding $2,500 annually.
+
+# Competitive Bidding
+Software or consulting engagements exceeding $25,000 require at least three written vendor quotes plus Security and Legal review prior to execution.

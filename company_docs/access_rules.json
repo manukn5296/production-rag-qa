@@ -1,0 +1,401 @@
+{
+  "hr_travel_policy.md": {
+    "doc_id": "hr_travel_policy",
+    "title": "Travel and Expense Policy",
+    "department": "hr",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "hr_pto_and_leave.pdf": {
+    "doc_id": "hr_pto_and_leave",
+    "title": "PTO and Leave Policy",
+    "department": "hr",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "hr_intern_onboarding.md": {
+    "doc_id": "hr_intern_onboarding",
+    "title": "Intern Onboarding Guide",
+    "department": "hr",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "hr_office_facilities.txt": {
+    "doc_id": "hr_office_facilities",
+    "title": "Office Facilities and Visitor Guide",
+    "department": "hr",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "hr_code_of_conduct.md": {
+    "doc_id": "hr_code_of_conduct",
+    "title": "Employee Code of Conduct",
+    "department": "hr",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "hr_remote_work_policy.docx": {
+    "doc_id": "hr_remote_work_policy",
+    "title": "Hybrid and Remote Work Policy",
+    "department": "hr",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "hr_compensation_bands.docx": {
+    "doc_id": "hr_compensation_bands",
+    "title": "2026 Compensation Bands and Bonus Targets",
+    "department": "hr",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "hr",
+      "finance",
+      "executive"
+    ]
+  },
+  "hr_performance_pip_guidelines.pdf": {
+    "doc_id": "hr_performance_pip_guidelines",
+    "title": "Performance Improvement Plan (PIP) Guidelines",
+    "department": "hr",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "hr",
+      "manager",
+      "executive"
+    ]
+  },
+  "fin_q3_revenue_report.pdf": {
+    "doc_id": "fin_q3_revenue_report",
+    "title": "Q3 2026 Financial Revenue Report",
+    "department": "finance",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ]
+  },
+  "fin_q4_budget_forecast.docx": {
+    "doc_id": "fin_q4_budget_forecast",
+    "title": "Q4 2026 Budget and Headcount Forecast",
+    "department": "finance",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ]
+  },
+  "fin_expense_reimbursement.md": {
+    "doc_id": "fin_expense_reimbursement",
+    "title": "Expense Reimbursement Policy",
+    "department": "finance",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "fin_vendor_procurement.txt": {
+    "doc_id": "fin_vendor_procurement",
+    "title": "Vendor Procurement Policy",
+    "department": "finance",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "fin_payroll_schedule.txt": {
+    "doc_id": "fin_payroll_schedule",
+    "title": "Payroll Schedule and 401k Benefits",
+    "department": "finance",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "fin_audit_findings_2026.pdf": {
+    "doc_id": "fin_audit_findings_2026",
+    "title": "2026 Internal SOX Audit Findings",
+    "department": "finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ]
+  },
+  "fin_ma_acquisition_memo.docx": {
+    "doc_id": "fin_ma_acquisition_memo",
+    "title": "Confidential M&A Memo: Project Atlas",
+    "department": "finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "executive"
+    ]
+  },
+  "eng_coding_standards.md": {
+    "doc_id": "eng_coding_standards",
+    "title": "Engineering Coding Standards",
+    "department": "engineering",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "eng_git_workflow.txt": {
+    "doc_id": "eng_git_workflow",
+    "title": "Git Branching and Release Workflow",
+    "department": "engineering",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "eng_incident_response_runbook.md": {
+    "doc_id": "eng_incident_response_runbook",
+    "title": "Production Incident Response Runbook",
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineering",
+      "manager",
+      "executive"
+    ]
+  },
+  "eng_cloud_architecture.pdf": {
+    "doc_id": "eng_cloud_architecture",
+    "title": "Cloud Infrastructure Architecture Overview",
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "engineering",
+      "manager",
+      "executive"
+    ]
+  },
+  "eng_api_rate_limits.docx": {
+    "doc_id": "eng_api_rate_limits",
+    "title": "Public API Rate Limits Specification",
+    "department": "engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "eng_security_pen_test_2026.pdf": {
+    "doc_id": "eng_security_pen_test_2026",
+    "title": "2026 External Penetration Test Report",
+    "department": "engineering",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineering",
+      "legal",
+      "executive"
+    ]
+  },
+  "eng_prod_credentials_rotation.txt": {
+    "doc_id": "eng_prod_credentials_rotation",
+    "title": "Production Credentials & KMS Rotation Policy",
+    "department": "engineering",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "engineering",
+      "executive"
+    ]
+  },
+  "legal_acceptable_use_policy.txt": {
+    "doc_id": "legal_acceptable_use_policy",
+    "title": "IT and AI Acceptable Use Policy",
+    "department": "legal",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "legal_data_privacy_gdpr.md": {
+    "doc_id": "legal_data_privacy_gdpr",
+    "title": "GDPR and Data Privacy Compliance Policy",
+    "department": "legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "legal_open_source_license_policy.md": {
+    "doc_id": "legal_open_source_license_policy",
+    "title": "Open Source Software License Policy",
+    "department": "legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "engineering",
+      "legal",
+      "manager",
+      "executive"
+    ]
+  },
+  "legal_nda_templates_guide.docx": {
+    "doc_id": "legal_nda_templates_guide",
+    "title": "NDA Templates and Contracting Guide",
+    "department": "legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "legal",
+      "manager",
+      "executive"
+    ]
+  },
+  "legal_litigation_hold_notice.pdf": {
+    "doc_id": "legal_litigation_hold_notice",
+    "title": "Confidential Litigation Hold Notice: Case 2026-CV-441",
+    "department": "legal",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ]
+  },
+  "legal_whistleblower_investigations.txt": {
+    "doc_id": "legal_whistleblower_investigations",
+    "title": "Whistleblower Investigation Protocol",
+    "department": "legal",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ]
+  },
+  "exec_company_okrs_2026.md": {
+    "doc_id": "exec_company_okrs_2026",
+    "title": "2026 Company Annual OKRs",
+    "department": "executive",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "manager",
+      "finance",
+      "hr",
+      "legal",
+      "engineering",
+      "executive"
+    ]
+  },
+  "exec_board_deck_summary.pdf": {
+    "doc_id": "exec_board_deck_summary",
+    "title": "Q3 2026 Board of Directors Executive Summary",
+    "department": "executive",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "executive"
+    ]
+  },
+  "exec_layoff_restructuring_plan.docx": {
+    "doc_id": "exec_layoff_restructuring_plan",
+    "title": "Confidential Restructuring Plan: Project Horizon",
+    "department": "executive",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "executive"
+    ]
+  }
+}

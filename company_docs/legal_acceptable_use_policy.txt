@@ -1,0 +1,7 @@
+IT and AI Acceptable Use Policy
+
+# Device Security
+Company laptops must have FileVault full-disk encryption enabled, automatic screen lock set to 5 minutes, and endpoint protection active.
+
+# External AI Tools
+Confidential customer data, source code, and financial figures must never be pasted into unapproved consumer AI chatbots. Only enterprise-contracted AI workspaces with zero data retention are permitted.

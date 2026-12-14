@@ -1,0 +1,7 @@
+Git Branching and Release Workflow
+
+# Branching Strategy
+We use trunk-based development off `main`. Feature branches must follow `feat/<ticket>-short-desc` or `fix/<ticket>-short-desc` and be squash-merged once CI is green.
+
+# Release Cadence
+Production releases deploy automatically from `main` twice daily at 10:00 AM and 3:00 PM PT, except during Friday afternoon deployment freezes after 2:00 PM PT.
